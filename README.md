@@ -1,13 +1,11 @@
 # Homebrew tap
 
-[Suzuri](https://github.com/harrywang/suzuri) is a live-preview Markdown editor for research writing, built on Zed.
+[Suzuri](https://github.com/harrywang/suzuri) is now in Homebrew's main cask list, so this tap is no longer needed:
 
 ```sh
-brew install --cask harrywang/tap/suzuri
+brew install --cask suzuri
 ```
 
-This installs `Suzuri.app` and the `suzuri` command. Suzuri updates itself from GitHub releases, so `brew upgrade` leaves it alone unless you pass `--greedy`.
-
-The cask follows new releases automatically: `.github/workflows/update-cask.yml` checks for one every six hours.
+If you installed Suzuri from this tap, `tap_migrations.json` points Homebrew to the main list.
 
 Bugs in Suzuri itself go to [harrywang/suzuri](https://github.com/harrywang/suzuri/issues).
